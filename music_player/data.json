@@ -1,0 +1,17 @@
+{
+    "artists": [
+        "Maneskin"
+    ],
+    "songs": [
+        {
+            "title": "Zitti E Buoni",
+            "artist": "Maneskin",
+            "path": "C:\\Users\\MoE InterCoDep\\Downloads\\song.mp3"
+        },
+        {
+            "title": "fe",
+            "artist": "Maneskin",
+            "path": "C:\\Users\\MoE InterCoDep\\Downloads\\Imagine Dragons - Believer.mp3"
+        }
+    ]
+}
